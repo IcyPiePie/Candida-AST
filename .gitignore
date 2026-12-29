@@ -12,3 +12,5 @@ results/
 *.joblib
 .DS_Store
 !examples/*.ome.tif
+!examples/Fig1b/*.ome.tif
+!examples/Fig1d/*.ome.tif
