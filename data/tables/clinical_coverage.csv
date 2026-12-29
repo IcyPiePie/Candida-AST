@@ -1,0 +1,14 @@
+label,pairs,group
+Candida albicans,1115,species
+Candida auris,477,species
+Candida parapsilosis,72,species
+Candida tropicalis,157,species
+AMB,203,drug
+ANF,204,drug
+CAS,204,drug
+FLC,204,drug
+ISA,197,drug
+ITR,204,drug
+MCF,204,drug
+POS,204,drug
+VRC,197,drug

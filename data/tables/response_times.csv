@@ -1,0 +1,16 @@
+drug,dose,feature,label,response_time_h,status,observation_end_h,threshold,response_direction,response_group_start_min,response_group_end_min,plotted_hours
+VRC,0.125,OD,OD,7.00111111111111,crossed,24.5011111111112,,,,,7.00111111111111
+VRC,0.125,cell_density_per_10000um2,Cell number,,not_reached,,0.5,decrease,,,3
+VRC,0.125,RG_cell_sum,Cell fluo. (R+G),,not_reached,,0.5,either,,,3
+VRC,0.125,G_ld_sum,LD fluo. (G),,crossed,,0.5,either,60,90,1.5
+VRC,0.125,G_ld_ratio,LD fluo. ratio (G),,crossed,,0.5,either,60,90,1.5
+AMB,1,OD,OD,14.5011111111111,crossed,24.001111111111,,,,,14.5011111111111
+AMB,1,cell_density_per_10000um2,Cell number,,crossed,,0.5,either,120,150,2.5
+AMB,1,RG_cell_sum,Cell fluo. (R+G),,crossed,,0.5,either,30,60,1
+AMB,1,G_ld_sum,LD fluo. (G),,crossed,,0.5,either,30,60,1
+AMB,1,G_ld_ratio,LD fluo. ratio (G),,crossed,,0.5,either,30,60,1
+CAS,1,OD,OD,1.50111111111111,crossed,24.5011111111112,,,,,1.50111111111111
+CAS,1,cell_density_per_10000um2,Cell number,,crossed,,0.5,either,60,90,1.5
+CAS,1,RG_cell_sum,Cell fluo. (R+G),,crossed,,0.5,either,60,90,1.5
+CAS,1,G_ld_sum,LD fluo. (G),,crossed,,0.5,either,60,90,1.5
+CAS,1,G_ld_ratio,LD fluo. ratio (G),,crossed,,0.5,either,60,90,1.5

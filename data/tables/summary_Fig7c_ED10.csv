@@ -1,0 +1,13 @@
+species,drug_class,n,CA,EA1
+Candida albicans,azole,365,0.8602739726027397,0.8575342465753425
+Candida albicans,echinocandin,219,0.9863013698630136,0.958904109589041
+Candida albicans,polyene,72,1.0,0.9583333333333334
+Candida auris,azole,145,0.8827586206896552,0.8275862068965517
+Candida auris,echinocandin,87,0.9425287356321839,0.7701149425287356
+Candida auris,polyene,29,1.0,0.8275862068965517
+Candida parapsilosis,azole,20,1.0,0.95
+Candida parapsilosis,echinocandin,12,1.0,0.6666666666666666
+Candida parapsilosis,polyene,4,1.0,1.0
+Candida tropicalis,azole,32,0.75,0.625
+Candida tropicalis,echinocandin,24,0.9166666666666666,0.7916666666666666
+Candida tropicalis,polyene,8,1.0,0.625

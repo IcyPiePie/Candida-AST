@@ -1,0 +1,4 @@
+phase,source_phase,mean_CA_pct,lo_pct,hi_pct,bootstrap_draws,bootstrap_frame_isolates
+train,fit,100.0,100.0,100.0,5000,204
+validation,OOF,89.95024875621891,88.3557108093976,91.41162088970682,5000,204
+test,test,90.36381514257621,88.61846019922237,91.90723201074496,5000,204

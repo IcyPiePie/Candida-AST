@@ -1,0 +1,37 @@
+species,drug,S,I_SDD,R,basis
+C. albicans,Voriconazole (VRC),≤0.125,0.25–0.5,≥1,CLSI
+C. albicans,Fluconazole (FLC),≤2,4 (SDD),≥8,CLSI
+C. albicans,Itraconazole (ITR),≤0.0625,—,>0.0625,EUCAST-derived
+C. albicans,Posaconazole (POS),≤0.0625,—,>0.0625,EUCAST-derived
+C. albicans,Isavuconazole (ISA),≤0.125,—,>0.125,Literature
+C. albicans,Caspofungin (CAS),≤0.25,0.5,≥1,CLSI
+C. albicans,Micafungin (MCF),≤0.25,0.5,≥1,CLSI
+C. albicans,Anidulafungin (ANF),≤0.25,0.5,≥1,CLSI
+C. albicans,Amphotericin B (AMB),≤1,—,>1,Literature
+C. tropicalis,Voriconazole (VRC),≤0.125,0.25–0.5,≥1,CLSI
+C. tropicalis,Fluconazole (FLC),≤2,4 (SDD),≥8,CLSI
+C. tropicalis,Itraconazole (ITR),≤0.125,—,>0.125,EUCAST-derived
+C. tropicalis,Posaconazole (POS),≤0.0625,—,>0.0625,EUCAST-derived
+C. tropicalis,Isavuconazole (ISA),≤0.125,—,>0.125,This study
+C. tropicalis,Caspofungin (CAS),≤0.25,0.5,≥1,CLSI
+C. tropicalis,Micafungin (MCF),≤0.25,0.5,≥1,CLSI
+C. tropicalis,Anidulafungin (ANF),≤0.25,0.5,≥1,CLSI
+C. tropicalis,Amphotericin B (AMB),≤1,—,>1,Literature
+C. parapsilosis,Voriconazole (VRC),≤0.125,0.25–0.5,≥1,CLSI
+C. parapsilosis,Fluconazole (FLC),≤2,4 (SDD),≥8,CLSI
+C. parapsilosis,Itraconazole (ITR),≤0.125,—,>0.125,EUCAST-derived
+C. parapsilosis,Posaconazole (POS),≤0.0625,—,>0.0625,EUCAST-derived
+C. parapsilosis,Isavuconazole (ISA),≤0.125,—,>0.125,This study
+C. parapsilosis,Caspofungin (CAS),≤2,4,≥8,CLSI
+C. parapsilosis,Micafungin (MCF),≤2,4,≥8,CLSI
+C. parapsilosis,Anidulafungin (ANF),≤2,4,≥8,CLSI
+C. parapsilosis,Amphotericin B (AMB),≤1,—,>1,Literature
+C. auris,Voriconazole (VRC),<2,—,≥2,Literature
+C. auris,Fluconazole (FLC),<32,—,≥32,CDC (tentative R)
+C. auris,Itraconazole (ITR),<0.25,—,≥0.25,Literature
+C. auris,Posaconazole (POS),<0.125,—,≥0.125,Literature
+C. auris,Isavuconazole (ISA),<0.5,—,≥0.5,Literature
+C. auris,Caspofungin (CAS),<2,—,≥2,CDC (tentative R)
+C. auris,Micafungin (MCF),<4,—,≥4,CDC (tentative R)
+C. auris,Anidulafungin (ANF),<4,—,≥4,CDC (tentative R)
+C. auris,Amphotericin B (AMB),<2,—,≥2,CDC (tentative R)

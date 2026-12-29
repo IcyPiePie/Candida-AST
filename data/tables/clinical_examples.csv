@@ -1,0 +1,13 @@
+example,species,drug,drug_class,original_MIC,original_relation,pred_MIC,pred_relation,ref_cat,pred_cat,interval_error,EA1,CA_correct,slot_00__cell_area_um2,slot_00__cell_aspect_ratio,slot_00__NR_ld_area_um2,slot_00__NR_ld_over_nonld_mean
+EX-01,Candida albicans,VRC,azole,0.03125,<,0.03125,=,S,S,0.0,True,True,14.758,1.288,0.751,93.807
+EX-02,Candida albicans,ANF,echinocandin,0.03125,<,0.03125,=,S,S,0.0,True,True,14.069,1.373,0.803,99.254
+EX-03,Candida albicans,AMB,polyene,0.25,=,0.5,=,S,S,1.0,True,True,25.726,1.369,0.913,132.251
+EX-04,Candida auris,POS,azole,0.03125,=,0.03125,=,L,L,0.0,True,True,11.774,1.579,0.056,7.504
+EX-05,Candida auris,MCF,echinocandin,0.0625,=,0.25,=,L,L,2.0,False,True,9.76,1.407,0.062,10.544
+EX-06,Candida auris,AMB,polyene,0.5,=,0.125,=,L,L,2.0,False,True,10.099,1.376,0.046,7.931
+EX-07,Candida parapsilosis,VRC,azole,0.03125,<,0.03125,=,S,S,0.0,True,True,12.915,1.722,0.676,102.602
+EX-08,Candida parapsilosis,MCF,echinocandin,2.0,=,2.0,=,S,S,0.0,True,True,12.87,1.498,0.666,124.117
+EX-09,Candida parapsilosis,AMB,polyene,0.25,=,0.125,=,S,S,1.0,True,True,13.044,1.333,0.691,99.981
+EX-10,Candida tropicalis,FLC,azole,0.25,=,0.25,=,S,S,0.0,True,True,19.084,1.468,0.785,108.865
+EX-11,Candida tropicalis,MCF,echinocandin,0.0625,=,0.03125,=,S,S,1.0,True,True,16.956,1.425,1.004,147.902
+EX-12,Candida tropicalis,AMB,polyene,0.25,=,0.25,=,S,S,0.0,True,True,19.463,1.419,0.999,135.121

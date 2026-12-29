@@ -1,0 +1,14 @@
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+.venv/
+results/
+*.lif
+*.nd2
+*.tif
+*.tiff
+*.npy
+*.npz
+*.joblib
+.DS_Store
+!examples/*.ome.tif

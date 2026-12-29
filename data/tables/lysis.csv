@@ -1,0 +1,11 @@
+field_id,drug,dose,round_index,actual_time_min,denominator,positive,fraction,percent,plot_status
+AST0513_04103958a5bf_0000,CTRL,0.0,3,150.40441665,344,0,0.0,0.0,author-confirmed numerator; author-noncell exclusions only; control screening incomplete
+AST0513_04103958a5bf_0001,CTRL,0.0,3,150.90811666666664,332,0,0.0,0.0,author-confirmed numerator; author-noncell exclusions only; control screening incomplete
+AST0513_04103958a5bf_0002,CTRL,0.0,3,151.37980000000002,323,0,0.0,0.0,author-confirmed numerator; author-noncell exclusions only; control screening incomplete
+AST0513_04103958a5bf_0003,CTRL,0.0,3,151.87901664999998,273,0,0.0,0.0,author-confirmed numerator; author-noncell exclusions only; control screening incomplete
+AST0513_04103958a5bf_0004,CTRL,0.0,3,152.486,233,0,0.0,0.0,author-confirmed numerator; author-noncell exclusions only; control screening incomplete
+AST0513_04103958a5bf_0045,CAS,1.0,3,175.33601665,63,21,0.3333333333333333,33.33333333333333,author-confirmed numerator; author-noncell exclusions only; control screening incomplete
+AST0513_04103958a5bf_0046,CAS,1.0,3,175.73215001666668,80,23,0.2875,28.749999999999996,author-confirmed numerator; author-noncell exclusions only; control screening incomplete
+AST0513_04103958a5bf_0047,CAS,1.0,3,176.1252333333333,43,15,0.3488372093023256,34.883720930232556,author-confirmed numerator; author-noncell exclusions only; control screening incomplete
+AST0513_04103958a5bf_0048,CAS,1.0,3,176.56333331666667,53,16,0.3018867924528302,30.18867924528302,author-confirmed numerator; author-noncell exclusions only; control screening incomplete
+AST0513_04103958a5bf_0049,CAS,1.0,3,176.99983333333333,58,15,0.2586206896551724,25.86206896551724,author-confirmed numerator; author-noncell exclusions only; control screening incomplete

@@ -1,0 +1,26 @@
+{
+  "A_isolate_equal": {
+    "id": "A_isolate_equal",
+    "group": null,
+    "power": 0.0,
+    "cap": 1.0
+  },
+  "B_range_sqrt": {
+    "id": "B_range_sqrt",
+    "group": "range_group",
+    "power": 0.5,
+    "cap": 2.0
+  },
+  "C_range_inverse": {
+    "id": "C_range_inverse",
+    "group": "range_group",
+    "power": 1.0,
+    "cap": 3.0
+  },
+  "D_dilution_sqrt": {
+    "id": "D_dilution_sqrt",
+    "group": "dose_group",
+    "power": 0.5,
+    "cap": 3.0
+  }
+}

@@ -1,0 +1,13 @@
+cell,drug_class,species,pairs,isolates,train,test,train_pairs,test_pairs,axis_low,axis_high
+1,azole,Candida albicans,620,124,51,73,255,365,-7,8
+2,azole,Candida auris,265,53,24,29,120,145,-7,8
+3,azole,Candida tropicalis,81,19,11,8,49,32,-7,8
+4,azole,Candida parapsilosis,40,8,4,4,20,20,-7,8
+5,polyene,Candida albicans,123,123,51,72,51,72,-7,1
+6,polyene,Candida auris,53,53,24,29,24,29,-7,1
+7,polyene,Candida tropicalis,19,19,11,8,11,8,-7,1
+8,polyene,Candida parapsilosis,8,8,4,4,4,4,-7,1
+9,echinocandin,Candida albicans,372,124,51,73,153,219,-6,6
+10,echinocandin,Candida auris,159,53,24,29,72,87,-6,6
+11,echinocandin,Candida tropicalis,57,19,11,8,33,24,-6,6
+12,echinocandin,Candida parapsilosis,24,8,4,4,12,12,-6,6

@@ -1,0 +1,8 @@
+group,pairs,isolates,difference_pp,contrast
+azole,996,202,0.5708946898705934,drug_class
+echinocandin,606,202,0.5464534548692964,drug_class
+polyene,202,202,0.0,drug_class
+Candida albicans,1107,123,0.20504437848611287,species
+Candida auris,468,52,0.9211775878442546,species
+Candida parapsilosis,72,8,1.3458994708994707,species
+Candida tropicalis,157,19,0.9220503488019411,species

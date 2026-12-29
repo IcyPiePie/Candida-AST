@@ -1,0 +1,246 @@
+drug,strain,column,feature_class,value,available_channels
+VRC,36,0,cell area,-0.053094613064050056,R and G; native values; author-approved gain30/30.6 comparability
+VRC,36,0,aspect ratio,-0.027706915515487155,R and G; native values; author-approved gain30/30.6 comparability
+VRC,36,0,cell fluo.,-0.1866309705045115,R and G; native values; author-approved gain30/30.6 comparability
+VRC,36,0,LD boundary distance,-0.5075245864510234,R and G; native values; author-approved gain30/30.6 comparability
+VRC,36,0,LD area,-0.9161943091385883,R and G; native values; author-approved gain30/30.6 comparability
+VRC,36,0,LD fluo.,-0.9623328159630135,R and G; native values; author-approved gain30/30.6 comparability
+VRC,36,0,LD fluo. ratio,-0.9308084473454095,R and G; native values; author-approved gain30/30.6 comparability
+VRC,492,1,cell area,0.010200559557617287,R and G; native values; author-approved gain30/30.6 comparability
+VRC,492,1,aspect ratio,-0.015620152510657013,R and G; native values; author-approved gain30/30.6 comparability
+VRC,492,1,cell fluo.,-0.14649646072305755,R and G; native values; author-approved gain30/30.6 comparability
+VRC,492,1,LD boundary distance,-0.230869143716026,R and G; native values; author-approved gain30/30.6 comparability
+VRC,492,1,LD area,-0.8562112056172716,R and G; native values; author-approved gain30/30.6 comparability
+VRC,492,1,LD fluo.,-0.9095332554580162,R and G; native values; author-approved gain30/30.6 comparability
+VRC,492,1,LD fluo. ratio,-0.8658044971729068,R and G; native values; author-approved gain30/30.6 comparability
+VRC,2295,2,cell area,0.00018456041972276203,R and G; native values; author-approved gain30/30.6 comparability
+VRC,2295,2,aspect ratio,-0.017760144537352196,R and G; native values; author-approved gain30/30.6 comparability
+VRC,2295,2,cell fluo.,-0.09243041762098911,R and G; native values; author-approved gain30/30.6 comparability
+VRC,2295,2,LD boundary distance,-0.004763473403267576,R and G; native values; author-approved gain30/30.6 comparability
+VRC,2295,2,LD area,-0.2211403886148332,R and G; native values; author-approved gain30/30.6 comparability
+VRC,2295,2,LD fluo.,-0.31135468432323443,R and G; native values; author-approved gain30/30.6 comparability
+VRC,2295,2,LD fluo. ratio,-0.2830378595919457,R and G; native values; author-approved gain30/30.6 comparability
+VRC,90028,3,cell area,-0.004730492075711579,R and G; native values; author-approved gain30/30.6 comparability
+VRC,90028,3,aspect ratio,-0.011565668467254266,R and G; native values; author-approved gain30/30.6 comparability
+VRC,90028,3,cell fluo.,-0.07474949101678124,R and G; native values; author-approved gain30/30.6 comparability
+VRC,90028,3,LD boundary distance,0.007457507662828071,R and G; native values; author-approved gain30/30.6 comparability
+VRC,90028,3,LD area,-0.4177174886363019,R and G; native values; author-approved gain30/30.6 comparability
+VRC,90028,3,LD fluo.,-0.4973937475000526,R and G; native values; author-approved gain30/30.6 comparability
+VRC,90028,3,LD fluo. ratio,-0.4787016764316075,R and G; native values; author-approved gain30/30.6 comparability
+VRC,18804,4,cell area,-0.0004911460169927514,R and G; native values; author-approved gain30/30.6 comparability
+VRC,18804,4,aspect ratio,-0.018246156098674828,R and G; native values; author-approved gain30/30.6 comparability
+VRC,18804,4,cell fluo.,-0.10049858642493603,R and G; native values; author-approved gain30/30.6 comparability
+VRC,18804,4,LD boundary distance,0.026709789658327102,R and G; native values; author-approved gain30/30.6 comparability
+VRC,18804,4,LD area,-0.4803795913184564,R and G; native values; author-approved gain30/30.6 comparability
+VRC,18804,4,LD fluo.,-0.5643629016762414,R and G; native values; author-approved gain30/30.6 comparability
+VRC,18804,4,LD fluo. ratio,-0.47331696790367744,R and G; native values; author-approved gain30/30.6 comparability
+VRC,9353,5,cell area,0.014536943011062956,R and G; native values; author-approved gain30/30.6 comparability
+VRC,9353,5,aspect ratio,-0.00029018970100287656,R and G; native values; author-approved gain30/30.6 comparability
+VRC,9353,5,cell fluo.,-0.3103787781918953,R and G; native values; author-approved gain30/30.6 comparability
+VRC,9353,5,LD boundary distance,0.0027017551456081854,R and G; native values; author-approved gain30/30.6 comparability
+VRC,9353,5,LD area,-0.3704409143738544,R and G; native values; author-approved gain30/30.6 comparability
+VRC,9353,5,LD fluo.,-0.6153417752782983,R and G; native values; author-approved gain30/30.6 comparability
+VRC,9353,5,LD fluo. ratio,-0.4275304299154503,R and G; native values; author-approved gain30/30.6 comparability
+VRC,8452,6,cell area,-0.013080749198295905,R and G; native values; author-approved gain30/30.6 comparability
+VRC,8452,6,aspect ratio,-3.42595530801851e-05,R and G; native values; author-approved gain30/30.6 comparability
+VRC,8452,6,cell fluo.,-0.3050351833057704,R and G; native values; author-approved gain30/30.6 comparability
+VRC,8452,6,LD boundary distance,0.017233575727249536,R and G; native values; author-approved gain30/30.6 comparability
+VRC,8452,6,LD area,-0.3035970202248704,R and G; native values; author-approved gain30/30.6 comparability
+VRC,8452,6,LD fluo.,-0.4726510187206126,R and G; native values; author-approved gain30/30.6 comparability
+VRC,8452,6,LD fluo. ratio,-0.23246465576251735,R and G; native values; author-approved gain30/30.6 comparability
+VRC,Crs5,7,cell area,-0.008827857340220032,R and G; native values; author-approved gain30/30.6 comparability
+VRC,Crs5,7,aspect ratio,-0.003195769339328978,R and G; native values; author-approved gain30/30.6 comparability
+VRC,Crs5,7,cell fluo.,-0.2896546797677636,R and G; native values; author-approved gain30/30.6 comparability
+VRC,Crs5,7,LD boundary distance,0.03400101633365717,R and G; native values; author-approved gain30/30.6 comparability
+VRC,Crs5,7,LD area,-0.20397344510061424,R and G; native values; author-approved gain30/30.6 comparability
+VRC,Crs5,7,LD fluo.,-0.23882295679915086,R and G; native values; author-approved gain30/30.6 comparability
+VRC,Crs5,7,LD fluo. ratio,0.027184911161461947,R and G; native values; author-approved gain30/30.6 comparability
+VRC,4079,8,cell area,0.018195823720951135,R and G; native values; author-approved gain30/30.6 comparability
+VRC,4079,8,aspect ratio,0.007461218885953968,R and G; native values; author-approved gain30/30.6 comparability
+VRC,4079,8,cell fluo.,-0.2549411929813771,R and G; native values; author-approved gain30/30.6 comparability
+VRC,4079,8,LD boundary distance,-0.0921826676926833,R and G; native values; author-approved gain30/30.6 comparability
+VRC,4079,8,LD area,-0.10544627735559593,R and G; native values; author-approved gain30/30.6 comparability
+VRC,4079,8,LD fluo.,-0.2540290549738054,R and G; native values; author-approved gain30/30.6 comparability
+VRC,4079,8,LD fluo. ratio,-0.0200773178005724,R and G; native values; author-approved gain30/30.6 comparability
+VRC,8454,9,cell area,0.026387941947220068,R and G; native values; author-approved gain30/30.6 comparability
+VRC,8454,9,aspect ratio,-0.011417777992456527,R and G; native values; author-approved gain30/30.6 comparability
+VRC,8454,9,cell fluo.,0.03450156061782155,R and G; native values; author-approved gain30/30.6 comparability
+VRC,8454,9,LD boundary distance,0.0418489652698486,R and G; native values; author-approved gain30/30.6 comparability
+VRC,8454,9,LD area,-0.05092021860320652,R and G; native values; author-approved gain30/30.6 comparability
+VRC,8454,9,LD fluo.,-0.08105076693431153,R and G; native values; author-approved gain30/30.6 comparability
+VRC,8454,9,LD fluo. ratio,-0.12410741816810487,R and G; native values; author-approved gain30/30.6 comparability
+VRC,Ctr8,10,cell area,0.024543193105400495,R and G; native values; author-approved gain30/30.6 comparability
+VRC,Ctr8,10,aspect ratio,0.005211803633552271,R and G; native values; author-approved gain30/30.6 comparability
+VRC,Ctr8,10,cell fluo.,0.05189161946958156,R and G; native values; author-approved gain30/30.6 comparability
+VRC,Ctr8,10,LD boundary distance,-0.005259128628756851,R and G; native values; author-approved gain30/30.6 comparability
+VRC,Ctr8,10,LD area,0.1286138106990207,R and G; native values; author-approved gain30/30.6 comparability
+VRC,Ctr8,10,LD fluo.,0.13062536563878827,R and G; native values; author-approved gain30/30.6 comparability
+VRC,Ctr8,10,LD fluo. ratio,0.096432983207093,R and G; native values; author-approved gain30/30.6 comparability
+AMB,411,11,cell area,0.10817356671632536,R and G; native values; author-approved gain30/30.6 comparability
+AMB,411,11,aspect ratio,-0.015620669738471083,R and G; native values; author-approved gain30/30.6 comparability
+AMB,411,11,cell fluo.,0.37094958306749354,R and G; native values; author-approved gain30/30.6 comparability
+AMB,411,11,LD boundary distance,-0.01914367527738434,R and G; native values; author-approved gain30/30.6 comparability
+AMB,411,11,LD area,0.4589246868498886,R and G; native values; author-approved gain30/30.6 comparability
+AMB,411,11,LD fluo.,0.5455554400354812,R and G; native values; author-approved gain30/30.6 comparability
+AMB,411,11,LD fluo. ratio,0.41406635231640704,R and G; native values; author-approved gain30/30.6 comparability
+AMB,90028,12,cell area,0.06195659018424264,R and G; native values; author-approved gain30/30.6 comparability
+AMB,90028,12,aspect ratio,-0.020728669790749627,R and G; native values; author-approved gain30/30.6 comparability
+AMB,90028,12,cell fluo.,0.3524774798586655,R and G; native values; author-approved gain30/30.6 comparability
+AMB,90028,12,LD boundary distance,-0.008016240761084193,R and G; native values; author-approved gain30/30.6 comparability
+AMB,90028,12,LD area,0.4749388709727711,R and G; native values; author-approved gain30/30.6 comparability
+AMB,90028,12,LD fluo.,0.5554998770626678,R and G; native values; author-approved gain30/30.6 comparability
+AMB,90028,12,LD fluo. ratio,0.406910871146816,R and G; native values; author-approved gain30/30.6 comparability
+AMB,18804,13,cell area,0.03824262691060426,R and G; native values; author-approved gain30/30.6 comparability
+AMB,18804,13,aspect ratio,0.009203930875506833,R and G; native values; author-approved gain30/30.6 comparability
+AMB,18804,13,cell fluo.,0.30450480017504566,R and G; native values; author-approved gain30/30.6 comparability
+AMB,18804,13,LD boundary distance,-0.0027317747477535077,R and G; native values; author-approved gain30/30.6 comparability
+AMB,18804,13,LD area,0.47921511414700363,R and G; native values; author-approved gain30/30.6 comparability
+AMB,18804,13,LD fluo.,0.5287602065337076,R and G; native values; author-approved gain30/30.6 comparability
+AMB,18804,13,LD fluo. ratio,0.38871341194235015,R and G; native values; author-approved gain30/30.6 comparability
+AMB,2295,14,cell area,0.07496328285189699,R and G; native values; author-approved gain30/30.6 comparability
+AMB,2295,14,aspect ratio,-0.00909082451084671,R and G; native values; author-approved gain30/30.6 comparability
+AMB,2295,14,cell fluo.,0.16096042341820715,R and G; native values; author-approved gain30/30.6 comparability
+AMB,2295,14,LD boundary distance,0.03434177300325457,R and G; native values; author-approved gain30/30.6 comparability
+AMB,2295,14,LD area,0.311064901295777,R and G; native values; author-approved gain30/30.6 comparability
+AMB,2295,14,LD fluo.,0.3972362199199862,R and G; native values; author-approved gain30/30.6 comparability
+AMB,2295,14,LD fluo. ratio,0.34902017187297274,R and G; native values; author-approved gain30/30.6 comparability
+AMB,9353,15,cell area,0.07747816557070342,R and G; native values; author-approved gain30/30.6 comparability
+AMB,9353,15,aspect ratio,9.106847928910507e-06,R and G; native values; author-approved gain30/30.6 comparability
+AMB,9353,15,cell fluo.,0.03436701563349257,R and G; native values; author-approved gain30/30.6 comparability
+AMB,9353,15,LD boundary distance,0.03746124773467856,R and G; native values; author-approved gain30/30.6 comparability
+AMB,9353,15,LD area,0.4568272112296037,R and G; native values; author-approved gain30/30.6 comparability
+AMB,9353,15,LD fluo.,0.5987232751358001,R and G; native values; author-approved gain30/30.6 comparability
+AMB,9353,15,LD fluo. ratio,0.6333498817865766,R and G; native values; author-approved gain30/30.6 comparability
+AMB,8452,16,cell area,0.09273315648595123,R and G; native values; author-approved gain30/30.6 comparability
+AMB,8452,16,aspect ratio,0.0029529178469682458,R and G; native values; author-approved gain30/30.6 comparability
+AMB,8452,16,cell fluo.,0.21873240061899069,R and G; native values; author-approved gain30/30.6 comparability
+AMB,8452,16,LD boundary distance,0.05213485022789691,R and G; native values; author-approved gain30/30.6 comparability
+AMB,8452,16,LD area,0.5507695265382149,R and G; native values; author-approved gain30/30.6 comparability
+AMB,8452,16,LD fluo.,0.6060654317205456,R and G; native values; author-approved gain30/30.6 comparability
+AMB,8452,16,LD fluo. ratio,0.5784038337335741,R and G; native values; author-approved gain30/30.6 comparability
+AMB,Ctr8,17,cell area,0.08420299239526223,R and G; native values; author-approved gain30/30.6 comparability
+AMB,Ctr8,17,aspect ratio,-0.00517163924419179,R and G; native values; author-approved gain30/30.6 comparability
+AMB,Ctr8,17,cell fluo.,0.32943211322562044,R and G; native values; author-approved gain30/30.6 comparability
+AMB,Ctr8,17,LD boundary distance,-0.07444627840861938,R and G; native values; author-approved gain30/30.6 comparability
+AMB,Ctr8,17,LD area,0.6460321406048963,R and G; native values; author-approved gain30/30.6 comparability
+AMB,Ctr8,17,LD fluo.,0.6663090975245926,R and G; native values; author-approved gain30/30.6 comparability
+AMB,Ctr8,17,LD fluo. ratio,0.6257373683924418,R and G; native values; author-approved gain30/30.6 comparability
+AMB,8454,18,cell area,0.03248801470540054,R and G; native values; author-approved gain30/30.6 comparability
+AMB,8454,18,aspect ratio,-0.04282064720385759,R and G; native values; author-approved gain30/30.6 comparability
+AMB,8454,18,cell fluo.,0.3698347428783735,R and G; native values; author-approved gain30/30.6 comparability
+AMB,8454,18,LD boundary distance,0.04030619712255618,R and G; native values; author-approved gain30/30.6 comparability
+AMB,8454,18,LD area,0.733227539983093,R and G; native values; author-approved gain30/30.6 comparability
+AMB,8454,18,LD fluo.,0.8049419220330375,R and G; native values; author-approved gain30/30.6 comparability
+AMB,8454,18,LD fluo. ratio,0.677869093842105,R and G; native values; author-approved gain30/30.6 comparability
+AMB,Crs5,19,cell area,-0.042475952380909565,R and G; native values; author-approved gain30/30.6 comparability
+AMB,Crs5,19,aspect ratio,0.005236073662129745,R and G; native values; author-approved gain30/30.6 comparability
+AMB,Crs5,19,cell fluo.,0.3585605284377873,R and G; native values; author-approved gain30/30.6 comparability
+AMB,Crs5,19,LD boundary distance,0.08635302858354942,R and G; native values; author-approved gain30/30.6 comparability
+AMB,Crs5,19,LD area,0.7544770669380325,R and G; native values; author-approved gain30/30.6 comparability
+AMB,Crs5,19,LD fluo.,0.7877373542337937,R and G; native values; author-approved gain30/30.6 comparability
+AMB,Crs5,19,LD fluo. ratio,0.6317276285181981,R and G; native values; author-approved gain30/30.6 comparability
+AMB,36,20,cell area,0.08239941156733736,R and G; native values; author-approved gain30/30.6 comparability
+AMB,36,20,aspect ratio,-0.025026661513092793,R and G; native values; author-approved gain30/30.6 comparability
+AMB,36,20,cell fluo.,0.45472208019057725,R and G; native values; author-approved gain30/30.6 comparability
+AMB,36,20,LD boundary distance,-0.09722970741382002,R and G; native values; author-approved gain30/30.6 comparability
+AMB,36,20,LD area,0.7491795007805692,R and G; native values; author-approved gain30/30.6 comparability
+AMB,36,20,LD fluo.,0.8268574345825073,R and G; native values; author-approved gain30/30.6 comparability
+AMB,36,20,LD fluo. ratio,0.7588600211804902,R and G; native values; author-approved gain30/30.6 comparability
+AMB,4079,21,cell area,0.07929731628266733,R and G; native values; author-approved gain30/30.6 comparability
+AMB,4079,21,aspect ratio,0.01206111279923277,R and G; native values; author-approved gain30/30.6 comparability
+AMB,4079,21,cell fluo.,0.4901285127931943,R and G; native values; author-approved gain30/30.6 comparability
+AMB,4079,21,LD boundary distance,-0.08461139960034064,R and G; native values; author-approved gain30/30.6 comparability
+AMB,4079,21,LD area,0.813213902860969,R and G; native values; author-approved gain30/30.6 comparability
+AMB,4079,21,LD fluo.,0.8690327955711564,R and G; native values; author-approved gain30/30.6 comparability
+AMB,4079,21,LD fluo. ratio,0.7900314506489639,R and G; native values; author-approved gain30/30.6 comparability
+AMB,492,22,cell area,0.09538475131009443,R and G; native values; author-approved gain30/30.6 comparability
+AMB,492,22,aspect ratio,-0.009376902386797805,R and G; native values; author-approved gain30/30.6 comparability
+AMB,492,22,cell fluo.,0.5417740189773326,R and G; native values; author-approved gain30/30.6 comparability
+AMB,492,22,LD boundary distance,-0.14581134078772537,R and G; native values; author-approved gain30/30.6 comparability
+AMB,492,22,LD area,0.8376511972506762,R and G; native values; author-approved gain30/30.6 comparability
+AMB,492,22,LD fluo.,0.9186633531125116,R and G; native values; author-approved gain30/30.6 comparability
+AMB,492,22,LD fluo. ratio,0.8219096011822895,R and G; native values; author-approved gain30/30.6 comparability
+CAS,492,23,cell area,0.11670744317946734,R and G; native values; author-approved gain30/30.6 comparability
+CAS,492,23,aspect ratio,0.0027077769920040118,R and G; native values; author-approved gain30/30.6 comparability
+CAS,492,23,cell fluo.,0.6854753388591572,R and G; native values; author-approved gain30/30.6 comparability
+CAS,492,23,LD boundary distance,-0.10779944366132461,R and G; native values; author-approved gain30/30.6 comparability
+CAS,492,23,LD area,0.9597274785597504,R and G; native values; author-approved gain30/30.6 comparability
+CAS,492,23,LD fluo.,0.9805294882556232,R and G; native values; author-approved gain30/30.6 comparability
+CAS,492,23,LD fluo. ratio,0.9253027186722532,R and G; native values; author-approved gain30/30.6 comparability
+CAS,4079,24,cell area,0.06666780726207602,R and G; native values; author-approved gain30/30.6 comparability
+CAS,4079,24,aspect ratio,0.04860495055974628,R and G; native values; author-approved gain30/30.6 comparability
+CAS,4079,24,cell fluo.,0.6213043467711722,R and G; native values; author-approved gain30/30.6 comparability
+CAS,4079,24,LD boundary distance,-0.08953346319447193,R and G; native values; author-approved gain30/30.6 comparability
+CAS,4079,24,LD area,0.9525613376468656,R and G; native values; author-approved gain30/30.6 comparability
+CAS,4079,24,LD fluo.,0.9791768118750649,R and G; native values; author-approved gain30/30.6 comparability
+CAS,4079,24,LD fluo. ratio,0.9129388987618622,R and G; native values; author-approved gain30/30.6 comparability
+CAS,9353,25,cell area,0.10684330155050904,R and G; native values; author-approved gain30/30.6 comparability
+CAS,9353,25,aspect ratio,-0.014524320401119332,R and G; native values; author-approved gain30/30.6 comparability
+CAS,9353,25,cell fluo.,0.5997388385646069,R and G; native values; author-approved gain30/30.6 comparability
+CAS,9353,25,LD boundary distance,0.018722366591027145,R and G; native values; author-approved gain30/30.6 comparability
+CAS,9353,25,LD area,0.926532326945441,R and G; native values; author-approved gain30/30.6 comparability
+CAS,9353,25,LD fluo.,0.9591400666250397,R and G; native values; author-approved gain30/30.6 comparability
+CAS,9353,25,LD fluo. ratio,0.8743062349491638,R and G; native values; author-approved gain30/30.6 comparability
+CAS,36,26,cell area,0.03087999254728327,R and G; native values; author-approved gain30/30.6 comparability
+CAS,36,26,aspect ratio,0.06445079674624016,R and G; native values; author-approved gain30/30.6 comparability
+CAS,36,26,cell fluo.,0.5528936621246157,R and G; native values; author-approved gain30/30.6 comparability
+CAS,36,26,LD boundary distance,-0.03897427491312305,R and G; native values; author-approved gain30/30.6 comparability
+CAS,36,26,LD area,0.8335331433503321,R and G; native values; author-approved gain30/30.6 comparability
+CAS,36,26,LD fluo.,0.9211591353969029,R and G; native values; author-approved gain30/30.6 comparability
+CAS,36,26,LD fluo. ratio,0.6959434559673494,R and G; native values; author-approved gain30/30.6 comparability
+CAS,411,27,cell area,0.14963899587759039,R and G; native values; author-approved gain30/30.6 comparability
+CAS,411,27,aspect ratio,0.01938171957468881,R and G; native values; author-approved gain30/30.6 comparability
+CAS,411,27,cell fluo.,0.49639260801805685,R and G; native values; author-approved gain30/30.6 comparability
+CAS,411,27,LD boundary distance,-0.01649552655874039,R and G; native values; author-approved gain30/30.6 comparability
+CAS,411,27,LD area,0.7055926217853464,R and G; native values; author-approved gain30/30.6 comparability
+CAS,411,27,LD fluo.,0.7703818556615966,R and G; native values; author-approved gain30/30.6 comparability
+CAS,411,27,LD fluo. ratio,0.5960598871423322,R and G; native values; author-approved gain30/30.6 comparability
+CAS,8454,28,cell area,0.07563127594609094,R and G; native values; author-approved gain30/30.6 comparability
+CAS,8454,28,aspect ratio,-0.018977970920762834,R and G; native values; author-approved gain30/30.6 comparability
+CAS,8454,28,cell fluo.,0.39234434572607524,R and G; native values; author-approved gain30/30.6 comparability
+CAS,8454,28,LD boundary distance,0.06297656466705365,R and G; native values; author-approved gain30/30.6 comparability
+CAS,8454,28,LD area,0.794891546040871,R and G; native values; author-approved gain30/30.6 comparability
+CAS,8454,28,LD fluo.,0.8404367060668484,R and G; native values; author-approved gain30/30.6 comparability
+CAS,8454,28,LD fluo. ratio,0.7143811380156864,R and G; native values; author-approved gain30/30.6 comparability
+CAS,Ctr8,29,cell area,-0.006137661780725153,R and G; native values; author-approved gain30/30.6 comparability
+CAS,Ctr8,29,aspect ratio,0.07418501815128366,R and G; native values; author-approved gain30/30.6 comparability
+CAS,Ctr8,29,cell fluo.,0.36612565392586993,R and G; native values; author-approved gain30/30.6 comparability
+CAS,Ctr8,29,LD boundary distance,0.038121050849807624,R and G; native values; author-approved gain30/30.6 comparability
+CAS,Ctr8,29,LD area,0.8052302699941969,R and G; native values; author-approved gain30/30.6 comparability
+CAS,Ctr8,29,LD fluo.,0.8274808900848197,R and G; native values; author-approved gain30/30.6 comparability
+CAS,Ctr8,29,LD fluo. ratio,0.7378082197662479,R and G; native values; author-approved gain30/30.6 comparability
+CAS,2295,30,cell area,0.13229743683832257,R and G; native values; author-approved gain30/30.6 comparability
+CAS,2295,30,aspect ratio,-0.02826140896591081,R and G; native values; author-approved gain30/30.6 comparability
+CAS,2295,30,cell fluo.,0.3313530859558891,R and G; native values; author-approved gain30/30.6 comparability
+CAS,2295,30,LD boundary distance,0.005841303913821575,R and G; native values; author-approved gain30/30.6 comparability
+CAS,2295,30,LD area,0.7143458196875108,R and G; native values; author-approved gain30/30.6 comparability
+CAS,2295,30,LD fluo.,0.7724430222791514,R and G; native values; author-approved gain30/30.6 comparability
+CAS,2295,30,LD fluo. ratio,0.6350532341121604,R and G; native values; author-approved gain30/30.6 comparability
+CAS,90028,31,cell area,0.04628852142559223,R and G; native values; author-approved gain30/30.6 comparability
+CAS,90028,31,aspect ratio,-0.0018408243108362296,R and G; native values; author-approved gain30/30.6 comparability
+CAS,90028,31,cell fluo.,0.2994221382178688,R and G; native values; author-approved gain30/30.6 comparability
+CAS,90028,31,LD boundary distance,-0.029382040673703876,R and G; native values; author-approved gain30/30.6 comparability
+CAS,90028,31,LD area,0.6655303021846039,R and G; native values; author-approved gain30/30.6 comparability
+CAS,90028,31,LD fluo.,0.7164819617583322,R and G; native values; author-approved gain30/30.6 comparability
+CAS,90028,31,LD fluo. ratio,0.5462724933142883,R and G; native values; author-approved gain30/30.6 comparability
+CAS,8452,32,cell area,0.09098252406880804,R and G; native values; author-approved gain30/30.6 comparability
+CAS,8452,32,aspect ratio,0.007528384124894667,R and G; native values; author-approved gain30/30.6 comparability
+CAS,8452,32,cell fluo.,0.2594149343961618,R and G; native values; author-approved gain30/30.6 comparability
+CAS,8452,32,LD boundary distance,0.03609933517121276,R and G; native values; author-approved gain30/30.6 comparability
+CAS,8452,32,LD area,0.6108116346979157,R and G; native values; author-approved gain30/30.6 comparability
+CAS,8452,32,LD fluo.,0.681353693012408,R and G; native values; author-approved gain30/30.6 comparability
+CAS,8452,32,LD fluo. ratio,0.5170473304435992,R and G; native values; author-approved gain30/30.6 comparability
+CAS,Crs5,33,cell area,-0.010827510063574606,R and G; native values; author-approved gain30/30.6 comparability
+CAS,Crs5,33,aspect ratio,0.004605394194637789,R and G; native values; author-approved gain30/30.6 comparability
+CAS,Crs5,33,cell fluo.,0.12999550045542882,R and G; native values; author-approved gain30/30.6 comparability
+CAS,Crs5,33,LD boundary distance,-0.023661982412345302,R and G; native values; author-approved gain30/30.6 comparability
+CAS,Crs5,33,LD area,0.5242461700163144,R and G; native values; author-approved gain30/30.6 comparability
+CAS,Crs5,33,LD fluo.,0.5775690836719292,R and G; native values; author-approved gain30/30.6 comparability
+CAS,Crs5,33,LD fluo. ratio,0.3587966195501914,R and G; native values; author-approved gain30/30.6 comparability
+CAS,18804,34,cell area,-0.014369441041998781,R and G; native values; author-approved gain30/30.6 comparability
+CAS,18804,34,aspect ratio,0.036923433566219736,R and G; native values; author-approved gain30/30.6 comparability
+CAS,18804,34,cell fluo.,0.20812541602928014,R and G; native values; author-approved gain30/30.6 comparability
+CAS,18804,34,LD boundary distance,0.0034682823690801215,R and G; native values; author-approved gain30/30.6 comparability
+CAS,18804,34,LD area,0.443903570772982,R and G; native values; author-approved gain30/30.6 comparability
+CAS,18804,34,LD fluo.,0.5108056322546565,R and G; native values; author-approved gain30/30.6 comparability
+CAS,18804,34,LD fluo. ratio,0.29007519230941475,R and G; native values; author-approved gain30/30.6 comparability
