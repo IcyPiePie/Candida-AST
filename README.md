@@ -1,6 +1,10 @@
 # Early single-cell lipid responses predict susceptibility in *Candida*
 
-Open a notebook to see its saved figures and tables. In notebooks 01–08, manuscript figures appear first, followed by plots recomputed from the supplied data. The [figure index](figures/index.csv) records the source PDF and image checksums.
+Open notebooks 01–08 to see each quantitative analysis, its plotting code and the saved output. The notebooks read measurements and archived predictions from the supplied tables. Model fitting is a separate, optional step.
+
+Each graph is exported individually to `results/subplots/` as SVG and 432 dpi PNG. Filenames start with the panel ID, for example `Fig1b_AMB.svg`. The dimensions passed to `chart` are the width and height of the plotting area in points. Legends and labels add space outside it. The inline previews group related graphs for comparison and are also saved in `results/panels/`.
+
+Plots use Arial when installed, with Liberation Sans and DejaVu Sans as fallbacks. To use an existing Arial installation outside the system font directories, set `FIGURE_FONT_DIR` to its folder.
 
 | Notebook | Contents |
 | --- | --- |
@@ -10,7 +14,7 @@ Open a notebook to see its saved figures and tables. In notebooks 01–08, manus
 | [03_Morphology.ipynb](03_Morphology.ipynb) | Cell morphology (Fig. 3 and Extended Data Fig. 3c–f) |
 | [04_Concentration.ipynb](04_Concentration.ipynb) | Concentration responses (Fig. 4) |
 | [05_Timing.ipynb](05_Timing.ipynb) | Response timing (Fig. 5 and Extended Data Figs. 4–5) |
-| [06_Exposure.ipynb](06_Exposure.ipynb) | Drug exposure (Fig. 6b–e and Extended Data Fig. 6b,c and the segmentation examples in Extended Data Fig. 7) |
+| [06_Exposure.ipynb](06_Exposure.ipynb) | Drug exposure (Fig. 6b–e and Extended Data Fig. 6b,c) |
 | [07_MIC.ipynb](07_MIC.ipynb) | MIC prediction (Fig. 6f and Extended Data Figs. 8–9) |
 | [08_Clinical.ipynb](08_Clinical.ipynb) | Clinical summaries and 12 examples (Fig. 7 and Extended Data Fig. 10b,c) |
 | [09_Tables.ipynb](09_Tables.ipynb) | Table 1 and Supplementary Tables 1–2 |
@@ -30,4 +34,4 @@ python -m pip install -r requirements.txt
 python run_notebooks.py
 ```
 
-Run a single notebook with `python run_notebooks.py 02`. Outputs are saved in `results/`.
+Run a single notebook with `python run_notebooks.py 02`. Executed copies are saved in `results/executed/`.
